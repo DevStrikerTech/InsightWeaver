@@ -1,0 +1,17 @@
+resources:
+  fake_store:
+    config:
+      base_url: {env_var: FAKE_STORE_BASE_URL}
+
+  gemini:
+    config:
+      gemini_api_key: {env_var: GEMINI_API_KEY}
+
+  pinecone:
+    config:
+      api_key:    {env_var: PINECONE_API_KEY}
+      index:      {env_var: PINECONE_INDEX}
+      dimension:  {env_var: PINECONE_DIMENSION}
+      metric:     {env_var: PINECONE_METRIC}
+      cloud:      {env_var: PINECONE_CLOUD}
+      region:     {env_var: PINECONE_REGION}

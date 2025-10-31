@@ -1,0 +1,43 @@
+[project]
+name = "insightweaver"
+version = "0.1.0"
+description = "A Dagster-based POC for generative business storytelling"
+readme = "README.md"
+authors = [
+  { name = "Nishat Ahmed", email = "nishat.ahmed@example.com" },
+]
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+  # Core Dagster
+  "dagster==1.11.0",
+  "dagster-pandas==0.27.0",
+  "dagstermill==0.27.0",
+  "dagster-graphql==1.11.0",
+  "dagster-webserver==1.11.0",
+
+  # dbt integration
+  "dagster-dbt==0.27.0",
+  "dbt-bigquery>=1.8.0",
+  "google-cloud-bigquery>=3.9.0",
+
+  # other data & AI libs
+  "papermill>=2.4.0",
+  "pandas",
+  "requests",
+  "google-generativeai",
+  "pinecone-client",
+  "langgraph",
+  "pydantic-ai",
+  "python-dotenv",
+
+  # UI & testing
+  "plotly",
+  "ipywidgets",
+  "dagit==1.11.0",
+  "pytest",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,11 @@
+name: 'insightweaver'
+version: '1.0'
+config-version: 2
+
+profile: 'insightweaver'
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_modules"

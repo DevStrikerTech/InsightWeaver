@@ -1,0 +1,12 @@
+insightweaver:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: "{{ env_var('GCP_PROJECT', 'gen-lang-client-0230788997') }}"
+      dataset: "{{ env_var('BQ_DATASET', 'insightweaver_analytics') }}"
+      location: "{{ env_var('BQ_LOCATION', 'europe-central2') }}"
+      keyfile: "{{ env_var('GOOGLE_APPLICATION_CREDENTIALS', 'gen-lang-client-0230788997-0a6caad33a10.json') }}"
+      threads: 4
+      timeout_seconds: 300
